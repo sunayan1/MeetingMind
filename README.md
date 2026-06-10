@@ -79,7 +79,7 @@ python3 -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install dependencies
-pip install fastapi uvicorn python-multipart assemblyai groq requests python-dotenv
+pip install fastapi uvicorn python-multipart elevenlabs groq requests python-dotenv
 ```
 
 ---
@@ -95,7 +95,7 @@ touch .env
 Add your API keys:
 
 ```
-ELEVENLABS_API_KEY=your_assemblyai_key_here
+ELEVENLABS_API_KEY=your_elevenlabs_key_here
 GROQ_API_KEY=your_groq_key_here
 NOTION_API_KEY=your_notion_key_here
 NOTION_DATABASE_ID=your_notion_database_id_here
