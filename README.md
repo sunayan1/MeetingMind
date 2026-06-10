@@ -43,6 +43,10 @@ Notion API → kanban cards created automatically
 | Task Management | Notion API |
 | Meeting Bot | MeetingBaaS |
 
+Alternatives of current Tech Stack: 
+- AssemblyAI instead of ElevenLabs
+- Gemini instead of Groq (Llama). Used Groq cause of rate limit by Gemini Flash.
+- Entire frontend was generated using lovable. Feel free to customize or rebuild from scratch. 
 ---
 
 ## 📋 Prerequisites
@@ -199,7 +203,7 @@ MeetingMind/
 ├── main.py             # CLI pipeline (for testing)
 ├── .env                # API keys (never commit this!)
 ├── .gitignore
-└── meeting_mind/       # React frontend
+└── frontend/       # React frontend
     ├── src/
     │   ├── routes/
     │   │   └── index.tsx   # Main page
