@@ -23,7 +23,7 @@ No manual note-taking. No follow-up emails. Just action.
 ```
 Meeting recording / Live bot
          ↓
-AssemblyAI → transcript with speaker labels
+ElevenLabs → transcript with speaker labels
          ↓
 Groq (Llama 3) → tasks with assignees + status
          ↓
@@ -38,7 +38,7 @@ Notion API → kanban cards created automatically
 |---|---|
 | Frontend | React + TypeScript (Lovable) |
 | Backend | Python + FastAPI |
-| Speech to Text | AssemblyAI |
+| Speech to Text | ElevenLabs |
 | AI / LLM | Groq (Llama 3.1) |
 | Task Management | Notion API |
 | Meeting Bot | MeetingBaaS |
@@ -53,7 +53,7 @@ Before you start, make sure you have:
 - Node.js 18+
 - npm or bun
 - The following free API keys (all free tier):
-  - [AssemblyAI](https://www.assemblyai.com) — speech to text
+   - [ElevenLabs](https://elevenlabs.io) — speech to text (Scribe v2)
   - [Groq](https://console.groq.com) — AI task extraction
   - [Notion](https://www.notion.so/my-integrations) — kanban board
   - [MeetingBaaS](https://meetingbaas.com) — live meeting bot (optional)
@@ -95,7 +95,7 @@ touch .env
 Add your API keys:
 
 ```
-ASSEMBLYAI_API_KEY=your_assemblyai_key_here
+ELEVENLABS_API_KEY=your_assemblyai_key_here
 GROQ_API_KEY=your_groq_key_here
 NOTION_API_KEY=your_notion_key_here
 NOTION_DATABASE_ID=your_notion_database_id_here
